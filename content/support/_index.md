@@ -8,15 +8,10 @@ description = "Our supporters"
 
 <div class="SponsorGrid">
   <div class="SponsorGrid-item">
-    <a href="https://libreriadesatoshi.com/">
-      <img src="/libreria-de-satoshi.png" alt="Libreria de satoshi Logo">
+    <a href="https://ismos.xyz/">
+      <img class="theme-logo theme-logo--light" src="/ismos-logo-black.png" alt="ISMOS Logo">
+      <img class="theme-logo theme-logo--dark" src="/ismos-logo-white.png" alt="ISMOS Logo">
     </a>
-    <h6>La Librería de Satoshi hace la educación técnica de Bitcoin accesible, con cursos y seminarios.</h6>
-  </div>
-  <div class="SponsorGrid-item">
-      <a href="https://b4os.dev">
-        <img src="/b4os.png" alt="B4OS Logo">
-      </a>
-    <h6>Programa gratutito de entrenamiento tecnico en Bitcoin para desarrolladores.</h6>
+    <h6>ISMOS ofrece cursos para aprender a construir sobre el protocolo Bitcoin, con becas disponibles.</h6>
   </div>
 </div>
