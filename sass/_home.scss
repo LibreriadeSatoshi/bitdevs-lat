@@ -66,6 +66,10 @@
     justify-content: flex-start;
     padding: 1rem;
     
+    &:only-child {
+      grid-column: 1 / -1;
+    }
+
     img {
       max-width: 80%;
       height: auto;

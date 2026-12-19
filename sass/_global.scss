@@ -99,3 +99,17 @@ h4 {
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
 }
+
+.theme-logo--dark {
+  display: none;
+}
+
+body.dark {
+  .theme-logo--light {
+    display: none;
+  }
+
+  .theme-logo--dark {
+    display: inline;
+  }
+}
