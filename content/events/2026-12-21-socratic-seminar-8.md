@@ -71,7 +71,7 @@ Grants y entrenamiento:
 
 ### Noticias
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- Joint statement on recent advances in cryptography: [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) y [OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 - [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [Joint statement on post-quantum signature prioritization](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166)
 
@@ -80,6 +80,9 @@ Grants y entrenamiento:
 **Attack model**
 - [Why Bitcoin needs to move off secp256k1 quickly](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
 - [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
+- [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/html/2612.13694v1)
+- [Bitcoin's Quantum Readiness: Exposure, Mitigations, and Upgrade Paths](https://presidiobtc.github.io/bitcoin-quantum/#how-quantum-affects-bitcoin)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/#fn2)
 
 **Waystone**
 - [Waystone: Bitcoin cryptography upgrade proposal](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789)
@@ -104,3 +107,16 @@ Grants y entrenamiento:
 
 **Running code**
 - [SHRINCSnet](https://shrincsnet.com/): signet con el diseño del 7 de diciembre y Hashcover activos, con faucet, explorer y wallet
+
+**Bitcoin Core**
+- [CVE-2025-62859: Block processing stall via witness malleation](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/)
+- [Security Advisories](https://bitcoincore.org/en/security-advisories/): implicaciones de la computación cuántica y la IA
+
+**Soft forks**
+- [BIP 349: OP_INTERNALKEY](https://github.com/bitcoin/bips/blob/master/bip-0349.md)
+
+**Mining**
+- [Bitcoin Hashrate Hijacking on unencrypted Stratum V1](https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1) y [the forged BGP route behind it](https://ipregistry.co/blog/bitcoin-mining-pool-forged-origin-bgp-hijack-stratum)
+
+**Wallets**
+- [Ledger app-bitcoin: improve BIP-340 conformance](https://github.com/LedgerHQ/app-bitcoin/pull/574)
