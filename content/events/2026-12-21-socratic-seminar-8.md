@@ -58,6 +58,7 @@ Los temas provienen de varias fuentes, como [Bitcoin Optech](https://bitcoinops.
 Grants y entrenamiento:
 
 - [ISMOS](https://ismos.xyz/)
+- [BOSS Challenge](https://ismos.xyz/en/dev/)
 
 ### Estadísticas de la Red
 
